@@ -23,15 +23,15 @@ docker compose up`
 
 ## Tester la connection à la database 
 
-`docker exec -it <microservice-name> sh
-apt update
-apt install -y mysql-client
-mysql -h <microservice-name hosting mysql> -u <username> -p <passwd> <database>`
+`docker exec -it <microservice-name> sh`
+<br>`apt update`</br>
+<br>`apt install -y mysql-client`</br>
+<br>`mysql -h <microservice-name hosting mysql> -u <username> -p <passwd> <database>`</br>
 
 ## Vérifier l'état de la gateway 
 
-`docker exec -it ms-payroll-api-gateway curl http://localhost/health
-curl http://localhost/health`
+<br>`docker exec -it ms-payroll-api-gateway`</br>
+`curl http://localhost/health`
 
 ## Vérifier l'état des microservices 
 
