@@ -1,6 +1,6 @@
 ## Création de réseau partagé
 
-Dans le docker-compose.yml crée les différents réseau : (backend celui utiliser par les microservices | gateway celui de la gateway et db celui de la db)
+Dans le docker-compose.yml crée les différents réseau : (backend celui utiliser par les microservices | gateway celui de la gateway et db celui de la db). Le paramètre internal: true doit être présent sur db et backend car uniquement la gateway doit être accessible via l'extérieur.
 
 ```text
 networks:
