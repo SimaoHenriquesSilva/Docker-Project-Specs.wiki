@@ -110,4 +110,21 @@ Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
 mysql>
 ```
 
+### Test de commande MYSQL :
+
+Test d'affiche des tables avec la commande ci-dessous :
+`SHOW TABLES;`
+
+Résultat attendu via le microservice :
+
+```text
++-------------------+
+| Tables_in_payroll |
++-------------------+
+| employees         |
+| employees_seq     |
++-------------------+
+2 rows in set (0.01 sec)
+```
+
 
