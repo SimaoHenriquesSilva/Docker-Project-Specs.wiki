@@ -6,6 +6,7 @@ Dans le docker-compose.yml crée les différents réseau : (backend celui utilis
 networks:
   backend:
     driver: bridge
+    internal: true
   gateway:
     driver: bridge
   db:
