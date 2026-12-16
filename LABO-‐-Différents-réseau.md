@@ -63,7 +63,7 @@ Mise à jour des paquets :
 
 Installation du paquet mysql-client :
 
-`apk add mysql`
+`apk add mysql-client`
 
 Connection à la database :
 
