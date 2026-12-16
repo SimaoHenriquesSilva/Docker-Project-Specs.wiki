@@ -9,3 +9,7 @@
 ## Vérifier 
 
 `sudo docker ps -a`
+
+## Suppression du repo 
+
+`sudo rm -f "directory"`
