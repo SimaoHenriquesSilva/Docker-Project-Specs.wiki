@@ -130,7 +130,7 @@ Résultat attendu via le microservice :
 
 Afficher contenu d'une table :
 
-`SELECT * FROM employees`
+`SELECT * FROM employees;`
 
 
 
