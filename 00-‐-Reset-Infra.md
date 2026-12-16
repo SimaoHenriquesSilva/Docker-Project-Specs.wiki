@@ -13,3 +13,11 @@
 ## Suppression du repo 
 
 `sudo rm -f "directory"`
+
+## Probleme spécifique DB
+
+Si la database n'a pas été crée après l'avoir supprimer il faut relancer un microservice :
+
+`sudo docker restart "id"`
+
+Retester ensuite.
