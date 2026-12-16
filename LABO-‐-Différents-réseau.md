@@ -132,5 +132,7 @@ Afficher contenu d'une table :
 
 `SELECT * FROM employees;`
 
+Tester le port via tcpdump :
 
+`tcpdump port "port"`
 
