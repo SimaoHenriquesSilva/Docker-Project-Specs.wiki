@@ -128,4 +128,9 @@ Résultat attendu via le microservice :
 2 rows in set (0.01 sec)
 ```
 
+Afficher contenu d'une table :
+
+`SELECT * FROM employees`
+
+
 
