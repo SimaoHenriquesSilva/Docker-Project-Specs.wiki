@@ -21,3 +21,6 @@ Si la database n'a pas été crée après l'avoir supprimer il faut relancer un 
 `sudo docker restart "id"`
 
 Retester ensuite.
+
+## Reset modifier :
+`docker system prunes -a --volumes'
