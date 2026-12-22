@@ -4,7 +4,7 @@
 
 ## Reset toute l'infra
 
-`docker system prunes -a --volumes`
+`docker system prune -a --volumes`
 
 ## Vérifier 
 
