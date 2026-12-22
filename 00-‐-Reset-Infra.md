@@ -2,6 +2,10 @@
 
 `sudo docker stop $(sudo docker ps -a -q)`
 
+## Tout down 
+
+`docker compose down -v`
+
 ## Reset toute l'infra
 
 `docker system prune -a --volumes`
