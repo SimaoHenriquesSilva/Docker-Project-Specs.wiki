@@ -12,7 +12,7 @@
 
 ## Suppression du repo 
 
-`sudo rm -f "directory"`
+`sudo rm -rf "directory"`
 
 ## Probleme spécifique DB
 
